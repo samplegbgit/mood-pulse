@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mood Pulse</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Mood Pulse</h1>
+<p>Enter your mood levels (0-100)</p>
+
+<div class="inputs">
+    <input type="number" id="happy" placeholder="Happiness">
+    <input type="number" id="stress" placeholder="Stress">
+    <input type="number" id="energy" placeholder="Energy">
+    <button onclick="generate()">Visualize</button>
+</div>
+
+<div class="visual">
+    <div class="pulse happy">Happy</div>
+    <div class="pulse stress">Stress</div>
+    <div class="pulse energy">Energy</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
